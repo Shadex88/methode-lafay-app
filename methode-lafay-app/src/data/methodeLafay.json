@@ -1,0 +1,1446 @@
+{
+  "metadata": {
+    "title": "Methode de Musculation au Feminin",
+    "subtitle": "80 exercices sans materiel",
+    "author": "Olivier Lafay",
+    "source": "Parties 1 et 2 (complet)",
+    "version": "2.0",
+    "note": "Version complete incluant: Bas du corps, Taille fine/Ventre plat, Poitrine, Bras, Souplesse et exercices complementaires."
+  },
+
+  "general_rules": {
+    "rest_between_programs": {
+      "duration_seconds": [180, 300],
+      "description": "Prendre 3 a 5 minutes de repos entre chaque programme specifique (ex: entre bas du corps et poitrine)"
+    },
+    "warmup": {
+      "required": true,
+      "description": "Echauffement obligatoire avant chaque seance (voir page 19 du PDF)"
+    },
+    "breathing": {
+      "general_rule": "Souffler pendant l'effort, inspirer pendant le relachement"
+    },
+    "progression_principle": "Ajouter une repetition a chaque serie des que possible. La progression de chaque partie du corps est independante.",
+    "fatigue_management": "Si fatiguee, faire une seance calme avec moins de repetitions. Si epuisee, sauter la seance.",
+    "training_split_option": "La seance peut etre coupee en deux parties dans la journee si trop longue."
+  },
+
+  "assessment": {
+    "description": "Tests physiques pour determiner le niveau de depart et si un reeequilibrage est necessaire avant de commencer la musculation.",
+    "tests": [
+      {
+        "id": "test_1",
+        "description": "Profil ventre de profil dans un miroir",
+        "responses": {
+          "a": "Tres bombe",
+          "b": "Bombe",
+          "c": "Plat"
+        }
+      },
+      {
+        "id": "test_2",
+        "description": "Exercice 19 - Flexion avant jambes tendues",
+        "responses": {
+          "a": "Doigts touchent le tibia",
+          "b": "Doigts touchent la cheville",
+          "c": "Doigts touchent le sol"
+        }
+      },
+      {
+        "id": "test_3",
+        "description": "Contraction vaginale consciente",
+        "responses": {
+          "a": "Tres difficile",
+          "b": "Difficile",
+          "c": "Facile"
+        }
+      },
+      {
+        "id": "test_4",
+        "description": "Inspiration profonde puis expiration en rentrant le ventre",
+        "responses": {
+          "a": "Tres difficile",
+          "b": "Difficile",
+          "c": "Facile"
+        }
+      },
+      {
+        "id": "test_5",
+        "description": "Exercice 7 - Position assise ecart lateral",
+        "responses": {
+          "a": "Atteint le genou",
+          "b": "Atteint le cote du mollet",
+          "c": "Atteint la cheville"
+        }
+      },
+      {
+        "id": "test_6",
+        "description": "Exercice 21 - Position quadrupedie",
+        "responses": {
+          "a": "Pose les mains",
+          "b": "Pose les avant-bras",
+          "c": "Pose le front"
+        }
+      },
+      {
+        "id": "test_7",
+        "description": "Exercice 30 - Souplesse arriere",
+        "responses": {
+          "a": "Pose les mains",
+          "b": "Pose les coudes",
+          "c": "Pose les epaules"
+        }
+      },
+      {
+        "id": "test_8",
+        "description": "Grand ecart lateral (exercice 23)",
+        "responses": {
+          "a": "Tres dur",
+          "b": "Dur",
+          "c": "Facile"
+        }
+      },
+      {
+        "id": "test_9",
+        "description": "Grand ecart facial (exercice 25)",
+        "responses": {
+          "a": "Tres dur",
+          "b": "Dur",
+          "c": "Facile"
+        }
+      }
+    ],
+    "interpretation": {
+      "all_a": {
+        "rebalancing_months": 3,
+        "description": "3 mois minimum de reeequilibrage avant musculation"
+      },
+      "mostly_a_and_b": {
+        "rebalancing_months": 2,
+        "description": "2 mois minimum de reeequilibrage"
+      },
+      "mostly_b_and_c": {
+        "rebalancing_months": 1,
+        "description": "1 mois minimum de reeequilibrage"
+      },
+      "all_c": {
+        "rebalancing_months": 0,
+        "description": "Peut commencer la musculation immediatement"
+      }
+    },
+    "retest_rule": "Refaire les tests apres la periode de reeequilibrage. Commencer la musculation quand plus aucune reponse 'a' et surtout des reponses 'c'."
+  },
+
+  "rebalancing_program": {
+    "description": "Programme de reeequilibrage du corps a faire avant de commencer la musculation si les tests l'indiquent.",
+    "frequency": "4 a 5 fois par semaine",
+    "less_motivated": {
+      "flexibility_exercises": [1, 3, 4, 7, 9, 10, 11, 13, 16, 17, 19, 21, 22, 23, 25, 26, 27, 30, 33, 34, 35],
+      "abs_exercises": "i1, i2, i3, J ou J1, J2, i, i5, i6 (au choix, niveau 1)",
+      "pelvic_floor": true,
+      "diaphragm": true
+    },
+    "more_motivated": {
+      "flexibility_exercises": "Tous les exercices de souplesse",
+      "abs_exercises": "i1, i2, i3, J ou J1, J2, i, i5, i6 (au choix, niveau 1)",
+      "pelvic_floor": true,
+      "diaphragm": true
+    }
+  },
+
+  "profiles": {
+    "description": "Profils d'entrainement pour personnaliser le planning hebdomadaire selon les objectifs.",
+    "frequent_training": [
+      {
+        "id": "profil_1",
+        "name": "Perdre du gras partout - Accent musculation",
+        "description": "Vous voulez perdre du gras (bas du corps, ventre, haut du corps). Accent sur la musculation.",
+        "weekly_schedule": {
+          "lundi": ["bas_du_corps", "poitrine", "bras", "endurance", "ventre", "intimite", "souplesse", "diaphragme"],
+          "mardi": ["repos"],
+          "mercredi": ["bas_du_corps", "poitrine", "bras", "endurance", "ventre", "intimite", "souplesse", "diaphragme"],
+          "jeudi": ["repos"],
+          "vendredi": ["bas_du_corps", "poitrine", "bras", "endurance", "ventre", "intimite", "souplesse", "diaphragme"],
+          "samedi": ["repos"],
+          "dimanche": ["repos"]
+        },
+        "endurance_per_week": "1 a 3 seances (jours sans musculation)",
+        "notes": "Favorise autant le modelage du corps que la perte de graisse."
+      },
+      {
+        "id": "profil_2",
+        "name": "Prendre du volume (trop maigre)",
+        "description": "Vous voulez prendre du volume car vous vous trouvez trop maigre.",
+        "weekly_schedule": "Meme tableau que profil 1",
+        "endurance_per_week": "Maximum 1 fois par semaine",
+        "nutrition_note": "Manger plus au lieu de manger moins"
+      },
+      {
+        "id": "profil_3",
+        "name": "Ameliorer performances sportives rapidement",
+        "description": "Vous voulez ameliorer rapidement vos performances sportives.",
+        "weekly_schedule": "Meme tableau que profil 1",
+        "endurance_per_week": "1 a 3 fois par semaine",
+        "nutrition_note": "Alimentation moderee (ni trop, ni trop peu)"
+      },
+      {
+        "id": "profil_4",
+        "name": "Perdre du gras partout - Accent endurance",
+        "description": "Vous voulez perdre du gras. Ce tableau met l'accent sur l'endurance.",
+        "weekly_schedule": {
+          "lundi": ["bas_du_corps", "poitrine", "bras", "endurance", "ventre", "intimite", "souplesse", "diaphragme"],
+          "mardi": ["endurance"],
+          "mercredi": ["repos"],
+          "jeudi": ["bas_du_corps", "poitrine", "bras", "endurance", "ventre", "intimite", "souplesse", "diaphragme"],
+          "vendredi": ["endurance"],
+          "samedi": ["repos"],
+          "dimanche": ["repos"]
+        },
+        "endurance_per_week": "2 a 3 seances",
+        "notes": "Favorise plus la perte de graisse que le modelage."
+      },
+      {
+        "id": "profil_5",
+        "name": "Ameliorer performances progressivement",
+        "description": "Ameliorer progressivement vos performances sportives.",
+        "weekly_schedule": "Meme tableau que profil 4",
+        "endurance_per_week": "1 a 2 fois par semaine",
+        "nutrition_note": "Alimentation moderee"
+      },
+      {
+        "id": "profil_6",
+        "name": "Accent bas du corps et taille",
+        "description": "Satisfaite du buste, accent sur bas du corps et taille (perdre du gras a ces endroits).",
+        "weekly_schedule": {
+          "lundi": ["bas_du_corps", "poitrine", "endurance", "ventre", "intimite", "souplesse", "diaphragme"],
+          "mardi": ["repos"],
+          "mercredi": ["bas_du_corps", "endurance", "ventre", "intimite", "souplesse", "diaphragme"],
+          "jeudi": ["repos"],
+          "vendredi": ["bas_du_corps", "poitrine", "endurance", "ventre", "intimite", "souplesse", "diaphragme"],
+          "samedi": ["repos"],
+          "dimanche": ["repos"]
+        },
+        "endurance_per_week": "Optionnel mais recommande",
+        "notes": "Bas du corps 3x/semaine, poitrine 2x/semaine. Adaptable: si insatisfaite du haut, inverser les priorites."
+      }
+    ],
+    "moderate_training": {
+      "id": "profil_modere",
+      "name": "Entrainement modere",
+      "description": "Pour celles qui veulent s'entretenir, perdre du poids progressivement, ou debuter en douceur.",
+      "weekly_schedule": {
+        "lundi": ["bas_du_corps", "poitrine", "bras", "ventre", "intimite", "souplesse", "diaphragme"],
+        "mardi": ["repos"],
+        "mercredi": ["endurance"],
+        "jeudi": ["repos"],
+        "vendredi": ["bas_du_corps", "poitrine", "bras", "ventre", "intimite", "souplesse", "diaphragme"],
+        "samedi": ["repos"],
+        "dimanche": ["repos"]
+      },
+      "endurance_per_week": "1 seance recommandee (mercredi)",
+      "notes": "Seance intimite du mercredi facultative. Peut evoluer vers entrainement frequent quand prete."
+    },
+    "customization_rules": [
+      "Chaque muscle doit etre exerce au moins 2 fois par semaine (lundi et vendredi minimum)",
+      "Exercer 3 fois par semaine les parties du corps qui posent probleme (ajouter mercredi)",
+      "Les bras ne sont a travailler que si trop gras ou trop maigres",
+      "La souplesse doit etre exercee a chaque seance de musculation",
+      "Revoir regulierement les tableaux car le profil peut changer avec la progression"
+    ]
+  },
+
+  "pelvic_floor": {
+    "description": "Exercices des muscles intimes (perinee) pour ameliorer tonicite et sensations.",
+    "levels": [
+      {
+        "level": 1,
+        "name": "Contractions longues",
+        "instructions": "Contractions vaginales de 3 a 5 secondes. 15 secondes de repos entre chaque contraction. Repeter aussi longtemps que possible sans depasser 5 minutes (~16 repetitions max).",
+        "contraction_seconds": [3, 5],
+        "rest_seconds": 15,
+        "max_duration_minutes": 5,
+        "approx_reps_at_max": 16,
+        "technique": "Contracter (serrer) l'anus sans contracter les fesses ni les muscles de l'interieur des cuisses. Concentration sur le vagin."
+      },
+      {
+        "level": 2,
+        "name": "Contractions rapides",
+        "instructions": "Series de 12 repetitions rapides. Contraction forte 1s en soufflant, relachement 1s. 4 series espacees de 45 secondes de repos.",
+        "reps_per_set": 12,
+        "sets": 4,
+        "contraction_seconds": 1,
+        "rest_between_reps_seconds": 1,
+        "rest_between_sets_seconds": 45,
+        "technique": "Le ventre se rentre naturellement. Imaginer que le ventre et le sexe ne font qu'un."
+      }
+    ]
+  },
+
+  "diaphragm": {
+    "description": "Exercice de respiration diaphragmatique. A faire a chaque seance.",
+    "note": "Details dans la section souplesse/respiration du PDF (page 17)"
+  },
+
+  "programs": {
+    "bas_du_corps": {
+      "name": "Bas du Corps",
+      "target_muscles": ["quadriceps", "fessiers", "ischio-jambiers", "adducteurs", "mollets"],
+      "levels": [
+        {
+          "level": 1,
+          "name": "Niveau 1",
+          "warmup": true,
+          "exercises": [
+            {
+              "exercise_id": "A",
+              "name": "Chaise (isometrique)",
+              "prescription": "Tenir le plus longtemps possible, objectif 3 minutes",
+              "type": "isometric",
+              "target_duration_seconds": 180,
+              "notes": "Si vous n'arrivez pas a tenir 3 min les premieres fois, insistez. Progressivement vous y parviendrez."
+            },
+            {
+              "exercise_id": "B1",
+              "name": "Flexion unilaterale (dans cadre de porte)",
+              "prescription": "3 series par jambe",
+              "sets": 3,
+              "rest_seconds": 120,
+              "notes": "Commencer par exercice B. Des que 25 reps a la 1ere serie de B, remplacer par B1. 2 min de repos entre jambe droite et jambe gauche.",
+              "initial_exercise": {
+                "exercise_id": "B",
+                "name": "Flexion unilaterale debutante",
+                "replace_when": "25 repetitions a la premiere serie"
+              }
+            },
+            {
+              "exercise_id": "C",
+              "name": "Extension de hanches au sol",
+              "prescription": "3 series",
+              "sets": 3,
+              "rest_seconds": 120
+            }
+          ],
+          "progression_criteria": {
+            "description": "Passer au niveau 2 quand:",
+            "conditions": [
+              "30 repetitions a B1 (premiere serie)",
+              "20 repetitions a C (premiere serie)"
+            ]
+          }
+        },
+        {
+          "level": 2,
+          "name": "Niveau 2",
+          "warmup": true,
+          "progression_principle": "Ajouter une repetition a chaque serie des que possible",
+          "exercises": [
+            {
+              "exercise_id": "B1",
+              "name": "Flexion unilaterale (dans cadre de porte)",
+              "prescription": "6 series de 5 reps (au depart) par jambe",
+              "sets": 6,
+              "initial_reps": 5,
+              "rest_seconds": 25,
+              "rest_between_legs_seconds": 120,
+              "notes": "Faire jambe droite d'abord (6 series), puis 2 min repos, puis jambe gauche (6 series)."
+            },
+            {
+              "exercise_id": "C",
+              "name": "Extension de hanches au sol",
+              "prescription": "4 series de 5 reps (au depart)",
+              "sets": 4,
+              "initial_reps": 5,
+              "rest_seconds": 25,
+              "notes": "Ajouter une repetition par serie des que la force le permet."
+            }
+          ],
+          "progression_criteria": {
+            "description": "Passer au niveau 3 quand:",
+            "conditions": [
+              "6 series de 15 repetitions (par jambe) a B1",
+              "Au moins 12 repetitions par serie a C"
+            ]
+          }
+        },
+        {
+          "level": 3,
+          "name": "Niveau 3",
+          "warmup": true,
+          "description": "Entrainement avance avec exercices unilateraux et series poussees au maximum. Travail d'une jambe puis de l'autre avec exercices enchaines.",
+          "exercises": [
+            {
+              "exercise_id": "A",
+              "name": "Chaise (isometrique)",
+              "prescription": "Tenir 3 minutes (faire ce que vous pouvez)",
+              "type": "isometric",
+              "target_duration_seconds": 180
+            },
+            {
+              "exercise_id": "C",
+              "name": "Extension de hanches au sol",
+              "prescription": "1 serie au maximum",
+              "sets": 1,
+              "notes": "Faire le maximum de repetitions"
+            },
+            {
+              "exercise_id": "D",
+              "name": "Saut vertical (bondissements)",
+              "prescription": "1 serie, arreter quand epuisee",
+              "sets": 1,
+              "notes": "Sauter en l'air le plus verticalement possible. Atterrir sur le premier tiers des pieds en pliant les jambes. Ne jamais retomber jambes tendues ni sur les talons."
+            },
+            {
+              "note": "--- Bloc jambe droite puis jambe gauche (alterner l'ordre une seance sur deux) ---"
+            },
+            {
+              "exercise_id": "B2",
+              "name": "Flexion unilaterale profonde",
+              "prescription": "1 serie poussee au maximum (10-20 reps)",
+              "sets": 1,
+              "rest_after_seconds": 60,
+              "notes": "Descendre plus bas que B1"
+            },
+            {
+              "exercise_id": "E",
+              "name": "Fente arriere surelevee",
+              "prescription": "1 serie au maximum, sans trop s'aider de la jambe qui touche le sol. Freiner la descente.",
+              "sets": 1,
+              "rest_after_seconds": 60
+            },
+            {
+              "exercise_id": "F",
+              "name": "Montee de marche unilaterale",
+              "prescription": "1 serie au maximum",
+              "sets": 1,
+              "equipment": "Chaise solide, lit ou meuble bas",
+              "rest_after_seconds": 60
+            },
+            {
+              "exercise_id": "G",
+              "name": "Elevation jambe arriere (4 pattes)",
+              "prescription": "1 serie au maximum, lentement",
+              "sets": 1,
+              "rest_after_seconds": 60,
+              "notes": "Lever la jambe tendue vers l'arriere. Ne pas lever pliee puis tendre. Faire sur le bord d'un lit/canape pour garder la jambe tendue."
+            },
+            {
+              "exercise_id": "G1",
+              "name": "Elevation jambe arriere variante",
+              "prescription": "1 serie au maximum, lentement",
+              "sets": 1,
+              "rest_after_seconds": 60
+            },
+            {
+              "note": "--- Repeter B2, E, F, G, G1 pour l'autre jambe ---"
+            },
+            {
+              "exercise_id": "H",
+              "name": "Exercice avance bas du corps",
+              "prescription": "1 serie au maximum",
+              "sets": 1
+            }
+          ],
+          "advanced_progression": {
+            "description": "Aller plus loin au niveau 3",
+            "hypothese_1_et_2": {
+              "step_1": "Atteindre 20 a 30 repetitions par exercice",
+              "step_2": "Reduire progressivement les temps de repos (environ 15 secondes de moins chaque mois)",
+              "step_3": "Reduire les repos au cas par cas - si les performances baissent, revenir a des repos plus longs",
+              "step_4": "Apres 2 mois, inverser G et G1 (G1 avant G)"
+            }
+          },
+          "leg_alternation_rule": "Une seance sur deux: commencer par jambe droite apres D. La seance suivante, commencer par jambe gauche."
+        }
+      ]
+    },
+
+    "taille_ventre": {
+      "name": "Taille Fine - Ventre Plat",
+      "target_muscles": ["abdominaux", "transverse", "obliques"],
+      "levels": [
+        {
+          "level": 1,
+          "name": "Niveau 1",
+          "description": "Programme complet. Ne faire que les exercices a votre portee, tenter les autres chaque mois.",
+          "objective": "Arriver a faire la seance complete facilement = ventre plat et tonique.",
+          "structure": {
+            "part_1": {
+              "description": "Deux programmes en alternance (alterner a chaque seance)",
+              "program_A": {
+                "exercises": ["i1", "i2", "i4", "i3", "J"],
+                "rest_between_exercises_seconds": 25,
+                "note": "Si un exercice est particulierement bien senti, le faire 2 fois au lieu d'1"
+              },
+              "program_B": {
+                "exercises": ["J1", "J2", "i", "i5", "i6"],
+                "rest_between_exercises_seconds": 25,
+                "note": "Si un exercice est particulierement bien senti, le faire 2 fois au lieu d'1"
+              }
+            },
+            "part_2": {
+              "description": "Apres la partie 1, prendre 1 min de repos puis:",
+              "exercises": [
+                {
+                  "exercise_id": "L",
+                  "prescription": "3 series",
+                  "rest_between_sets_seconds": 60
+                },
+                {
+                  "exercise_id": "K",
+                  "prescription": "1 a 3 minutes",
+                  "rest_after_seconds": 60,
+                  "note": "Rotation de buste avec baton, mouvement lent et regulier"
+                },
+                {
+                  "exercise_id": "O",
+                  "prescription": "Pour finir"
+                }
+              ]
+            }
+          },
+          "technique_reminder": "Pendant l'execution, penser a serrer anus et vagin (comme indique pour les muscles intimes)."
+        },
+        {
+          "level": 2,
+          "name": "Niveau 2",
+          "warning": "Ce programme epaissit la taille (plus de volume aux muscles). Deconseille si vous voulez conserver une taille tres fine ou si vos hanches sont tres etroites. Conseille pour les sportives qui veulent des abdos legeurement apparents.",
+          "reversibility_note": "Si vous prenez trop de masse musculaire, il suffit de cesser l'exercice ou diminuer les reps pour voir la masse disparaitre.",
+          "structure": {
+            "step_1": "Faire le programme complet de niveau 1",
+            "step_2": {
+              "description": "Ajouter 1 a 2 series des exercices suivants:",
+              "exercises": ["M", "L", "N"],
+              "rest_between_sets_seconds": 60
+            }
+          }
+        }
+      ]
+    },
+
+    "poitrine": {
+      "name": "Poitrine - Une poitrine ferme et remodelee",
+      "target_muscles": ["pectoraux", "dorsaux", "deltoides"],
+      "explanation": "Le sein n'est pas un muscle. L'entrainement des pectoraux a un effet indirect: meilleure congestion = meilleure elasticite de la peau = meilleur soutien. Plus les pectoraux sont volumineux, plus la peau est tendue. Le travail du dos redresse le buste et fait ressortir la cage thoracique.",
+      "preparation": {
+        "name": "Preparation a l'entrainement",
+        "duration": "2 semaines minimum",
+        "frequency": "2 seances par semaine, 1 journee de repos entre chaque",
+        "exercises": [
+          {
+            "exercise_id": "P",
+            "name": "Dips entre deux chaises",
+            "prescription": "3 series, objectif 20-25 reps a la 1ere serie",
+            "sets": 3,
+            "rest_seconds": 90,
+            "progression_if_too_hard": [
+              "Mains en appui sur meuble ~1m de haut, pieds au sol",
+              "Quand 20 reps: descendre a ~70cm de haut",
+              "Quand 20 reps: descendre a ~45cm (chaises)"
+            ]
+          },
+          {
+            "exercise_id": "R",
+            "name": "Pompes ecartees",
+            "prescription": "3 series, objectif 20-25 reps a la 1ere serie",
+            "sets": 3,
+            "rest_seconds": 90,
+            "notes": "Position debutante, pieds au sol"
+          }
+        ],
+        "progression_to_level_1": "Quand 20 reps a la 1ere serie de P et R (ou apres 3 semaines max)"
+      },
+      "levels": [
+        {
+          "level": 1,
+          "name": "Niveau 1",
+          "exercises": [
+            {
+              "exercise_id": "R",
+              "name": "Pompes ecartees",
+              "prescription": "6 series, commencer a 6x4, objectif 6x10",
+              "sets": 6,
+              "initial_reps": 4,
+              "target_reps": 10,
+              "rest_seconds": 25,
+              "speed": "Le plus vite possible",
+              "amplitude": "Reduite (ne pas descendre a fond, ne pas tendre les bras en haut)",
+              "progression": "Quand 6x10 pieds au sol: mettre les pieds sur une chaise (~45cm). Recommencer a 6x3."
+            },
+            {
+              "exercise_id": "Q",
+              "name": "Pompes serrees",
+              "prescription": "6 series, commencer a 6x3, objectif 6x10",
+              "sets": 6,
+              "initial_reps": 3,
+              "target_reps": 10,
+              "rest_seconds": 25,
+              "speed": "Le plus vite possible",
+              "amplitude": "Reduite"
+            },
+            {
+              "exercise_id": "P",
+              "name": "Dips entre deux chaises",
+              "prescription": "6 series, commencer a 6x3, objectif 6x10",
+              "sets": 6,
+              "initial_reps": 3,
+              "target_reps": 10,
+              "rest_seconds": 25,
+              "speed": "Le plus vite possible",
+              "amplitude": "Reduite (partie moyenne du mouvement uniquement)"
+            },
+            {
+              "note": "--- 1 min 30 de repos ---"
+            },
+            {
+              "exercise_id": "T",
+              "name": "Traction dorsale (position sportive)",
+              "prescription": "2 series au maximum, objectif 20-25 reps a la 1ere serie",
+              "sets": 2,
+              "rest_seconds": 60,
+              "alternation": "Une fois sur deux, remplacer T par T1",
+              "target_reps_first_set": [20, 25]
+            }
+          ],
+          "progression_criteria": {
+            "description": "Passer au niveau 2 quand:",
+            "conditions": [
+              "6 series de 10 repetitions a R (pieds sur chaise)",
+              "6 series de 10 repetitions a Q",
+              "6 series de 10 repetitions a P"
+            ]
+          },
+          "if_satisfied": {
+            "description": "Si poitrine satisfaisante apres niveau 1:",
+            "actions": [
+              "Passer en pleine amplitude (descendre le plus bas, remonter bras tendus)",
+              "Rythme normal (plus lent)",
+              "Inutile de depasser 10 reps par serie",
+              "2 seances par semaine suffisent pour l'entretien",
+              "Ajouter exercice U apres T/T1 avec 1min30 de repos"
+            ]
+          }
+        },
+        {
+          "level": 2,
+          "name": "Niveau 2",
+          "description": "Les pieds sont desormais en appui sur une chaise pour R. Q passe aussi pieds sur chaise.",
+          "exercises": [
+            {
+              "exercise_id": "R",
+              "name": "Pompes ecartees (pieds sur chaise)",
+              "prescription": "6 series, commencer a 6x3, objectif 6x10",
+              "sets": 6,
+              "initial_reps": 3,
+              "target_reps": 10,
+              "rest_seconds": 25,
+              "speed": "Le plus vite possible",
+              "amplitude": "Reduite",
+              "foot_position": "Pieds sur chaise (~45cm)"
+            },
+            {
+              "exercise_id": "Q",
+              "name": "Pompes serrees (pieds sur chaise)",
+              "prescription": "6 series, commencer a 6x3, objectif 6x10",
+              "sets": 6,
+              "initial_reps": 3,
+              "target_reps": 10,
+              "rest_seconds": 25,
+              "speed": "Le plus vite possible",
+              "amplitude": "Reduite",
+              "foot_position": "Pieds sur chaise (~45cm)"
+            },
+            {
+              "exercise_id": "P1",
+              "name": "Dips amplitude reduite (pieds sureleves)",
+              "prescription": "6 series, commencer a 6x3, objectif 6x10",
+              "sets": 6,
+              "initial_reps": 3,
+              "target_reps": 10,
+              "rest_seconds": 25,
+              "speed": "Le plus vite possible",
+              "amplitude": "Reduite"
+            },
+            {
+              "note": "--- 1 min 30 de repos ---"
+            },
+            {
+              "exercise_id": "T",
+              "name": "Traction dorsale (position sportive)",
+              "prescription": "2 series au maximum, objectif 20-25 reps",
+              "sets": 2,
+              "rest_seconds": 60,
+              "alternation": "Alterner T et T1"
+            },
+            {
+              "note": "--- 1 min 30 de repos ---"
+            },
+            {
+              "exercise_id": "U",
+              "name": "Pont (bridge)",
+              "prescription": "Voir description partie 2"
+            }
+          ],
+          "progression_criteria": {
+            "description": "Passer au niveau 3 quand:",
+            "conditions": [
+              "6 series de 10 repetitions a Q (pieds sur chaise)",
+              "6 series de 10 repetitions a P1"
+            ]
+          },
+          "if_satisfied": {
+            "description": "Si poitrine satisfaisante apres niveau 2:",
+            "actions": [
+              "Passer en pleine amplitude",
+              "Rythme normal",
+              "Remplacer P1 par P2",
+              "2 seances par semaine pour l'entretien"
+            ]
+          }
+        },
+        {
+          "level": 3,
+          "name": "Niveau 3",
+          "exercises": [
+            {
+              "exercise_id": "S",
+              "name": "Pompes ecartees (dips entre barres paralleles)",
+              "prescription": "6 series, commencer a 6x3, objectif 6x10",
+              "sets": 6,
+              "initial_reps": 3,
+              "target_reps": 10,
+              "rest_seconds": 25,
+              "speed": "Le plus vite possible"
+            },
+            {
+              "exercise_id": "Q",
+              "name": "Pompes serrees (pieds sur chaise)",
+              "prescription": "6 series, commencer a 6x3, objectif 6x10",
+              "sets": 6,
+              "initial_reps": 3,
+              "target_reps": 10,
+              "rest_seconds": 25,
+              "speed": "Le plus vite possible",
+              "amplitude": "Reduite",
+              "foot_position": "Pieds sur chaise"
+            },
+            {
+              "exercise_id": "P1",
+              "name": "Dips variante",
+              "prescription": "6 series, commencer a 6x3, objectif 6x10",
+              "sets": 6,
+              "initial_reps": 3,
+              "target_reps": 10,
+              "rest_seconds": 25,
+              "speed": "Le plus vite possible",
+              "amplitude": "Reduite"
+            },
+            {
+              "note": "--- 1 min 30 de repos ---"
+            },
+            {
+              "exercise_id": "T",
+              "name": "Traction dorsale (sportive)",
+              "prescription": "2 series au maximum, objectif 20-25 reps",
+              "sets": 2,
+              "rest_seconds": 60,
+              "alternation": "Alterner T et T1"
+            },
+            {
+              "note": "--- 1 min 30 de repos ---"
+            },
+            {
+              "exercise_id": "U",
+              "name": "Pont (bridge)",
+              "prescription": "Voir p.124-125"
+            }
+          ],
+          "progression_criteria": {
+            "description": "Bilan quand:",
+            "conditions": [
+              "6 series de 10 repetitions a S",
+              "6 series de 10 repetitions a Q (pieds sur chaise)",
+              "6 series de 10 repetitions a P1"
+            ]
+          },
+          "if_satisfied": {
+            "actions": [
+              "Passer en pleine amplitude",
+              "Rythme normal",
+              "Remplacer P1 par P2",
+              "2 seances/semaine pour entretien",
+              "Si trop de volume: passer a 4 series au lieu de 6"
+            ]
+          },
+          "if_not_satisfied": "Suivre les consignes p.109 (aller encore plus loin)"
+        }
+      ],
+      "advanced": {
+        "name": "Aller encore plus loin",
+        "options": [
+          "Placer les pieds sur un support plus eleve qu'une chaise pour Q et P2 (meuble 70cm+, machine a laver...)",
+          "Executer Q avec les mains de plus en plus rapprochees (35cm -> 25cm -> 15cm)",
+          "Adopter la position 'athlete' puis 'haut niveau' a T et T1 pour augmenter force/volume du dos",
+          "Executer V a demi-amplitude puis amplitude complete. 2 series de V apres T/T1 avec 1min30 de repos. Objectif 15-20 reps avant amplitude complete."
+        ]
+      }
+    },
+
+    "bras": {
+      "name": "Des bras galbes",
+      "target_muscles": ["biceps", "triceps"],
+      "description": "Programme pour galber les bras. Permet de perdre la graisse accumulee sur les bras ou d'epaissir des bras trop maigres. L'alimentation fait la difference: moderee pour mincir, normale pour galber, abondante pour grossir.",
+      "no_levels": true,
+      "exercises": [
+        {
+          "exercise_id": "W",
+          "name": "Pompes murales progressives",
+          "prescription": "1 serie au maximum",
+          "sets": 1
+        },
+        {
+          "exercise_id": "Y",
+          "name": "Extension sur support",
+          "prescription": "1 serie au maximum",
+          "sets": 1
+        },
+        {
+          "exercise_id": "X",
+          "name": "Dips sur chaise (triceps)",
+          "prescription": "1 serie au maximum",
+          "sets": 1
+        },
+        {
+          "exercise_id": "Z",
+          "name": "Traction barre supination (biceps)",
+          "prescription": "1 serie si mincir/galber, 2 series si grossir",
+          "sets_toning": 1,
+          "sets_bulking": 2,
+          "rest_between_sets_seconds": 90,
+          "positions": {
+            "sportive": "Position de base. Suffit pour entretien/amincissement. Objectif 20-25 reps concentrees.",
+            "athlete": "Plus difficile. Adopter quand 20+ reps en sportive.",
+            "haut_niveau": "Tres difficile. Adopter quand 20+ reps en athlete."
+          }
+        }
+      ],
+      "monitoring": "Surveiller les transformations des bras. Quand satisfaite, ne pas chercher a rendre chaque mouvement plus dur. Entretenir les performances."
+    }
+  },
+
+  "exercises": {
+    "bas_du_corps": [
+      {
+        "id": "A",
+        "name": "Chaise (isometrique)",
+        "type": "isometric",
+        "target_muscles": ["quadriceps", "fessiers"],
+        "description": "Position de la chaise dos au mur, cuisses paralleles au sol. Tenir le plus longtemps possible.",
+        "execution": "Dos plaque contre le mur, descendre jusqu'a ce que les cuisses soient paralleles au sol. Maintenir la position.",
+        "breathing": "Respiration reguliere, ne pas bloquer",
+        "target_duration_seconds": 180,
+        "equipment": "Mur"
+      },
+      {
+        "id": "B",
+        "name": "Flexion unilaterale debutante (dans cadre de porte)",
+        "type": "reps",
+        "target_muscles": ["quadriceps", "fessiers"],
+        "description": "Flexion sur une jambe dans un cadre de porte, descente partielle (cuisse ne descend pas jusqu'a parallele).",
+        "execution": "Debout dans le cadre d'une porte, se tenir aux montants a hauteur de la taille. Petite flexion sur une jambe puis remonter jambe tendue. Ne pas descendre trop bas (moins que la moitie du mouvement complet).",
+        "breathing": "Inspirer en descendant, souffler en remontant",
+        "equipment": "Cadre de porte",
+        "notes": "Ne pas serrer trop fort les montants, les prendre 'du bout des doigts'. 2 min de repos entre jambe droite et gauche (peut aller jusqu'a 3 min)."
+      },
+      {
+        "id": "B1",
+        "name": "Flexion unilaterale intermediaire",
+        "type": "reps",
+        "target_muscles": ["quadriceps", "fessiers"],
+        "description": "Meme position que B mais descente jusqu'a cuisse parallele au sol.",
+        "execution": "Debout dans le cadre de porte. Descendre jusqu'a ce que la cuisse soit parallele au sol, puis remonter jambe tendue.",
+        "breathing": "Inspirer en descendant, souffler en remontant",
+        "equipment": "Cadre de porte",
+        "notes": "Se tenir aux montants du bout des doigts. 2-3 min de repos entre jambe droite et gauche."
+      },
+      {
+        "id": "B2",
+        "name": "Flexion unilaterale profonde",
+        "type": "reps",
+        "target_muscles": ["quadriceps", "fessiers", "ischio-jambiers"],
+        "description": "Meme position que B1 mais descente le plus bas possible (en-dessous de la parallele).",
+        "execution": "Reprendre la technique de B1 mais descendre le plus bas possible, puis remonter jambe tendue.",
+        "breathing": "Inspirer en descendant, souffler en remontant",
+        "equipment": "Cadre de porte"
+      },
+      {
+        "id": "C",
+        "name": "Extension de hanches au sol (pont fessier)",
+        "type": "reps",
+        "target_muscles": ["fessiers", "ischio-jambiers", "lombaires"],
+        "description": "Allongee au sol, soulever les hanches en contractant les fessiers.",
+        "execution": "Allongee sur le dos, jambes pliees, pieds a plat. Soulever les hanches en contractant les fessiers. Redescendre lentement.",
+        "breathing": "Souffler en montant, inspirer en descendant",
+        "notes": "Rentrer le ventre pendant l'execution pour obtenir/conserver un ventre plat."
+      },
+      {
+        "id": "D",
+        "name": "Saut vertical (bondissements)",
+        "type": "reps",
+        "target_muscles": ["quadriceps", "fessiers", "mollets"],
+        "description": "Sauts verticaux enchaines sans temps d'arret au sol.",
+        "execution": "Sauter en l'air le plus verticalement possible. Atterrir sur le premier tiers des pieds en pliant les jambes jusqu'a cuisses paralleles. Immediatement rebondir sans temps d'arret.",
+        "safety": "Ne jamais retomber sur les talons! Ne jamais retomber jambes tendues!",
+        "breathing": "Souffler en sautant"
+      },
+      {
+        "id": "E",
+        "name": "Fente arriere surelevee",
+        "type": "reps",
+        "target_muscles": ["quadriceps", "fessiers", "ischio-jambiers"],
+        "description": "Fente avec pied arriere sureleve sur une chaise.",
+        "execution": "Pied arriere sur une chaise. Descendre en freinant autant que possible. Remonter sans trop s'aider de la jambe qui touche le sol.",
+        "equipment": "Chaise solide, lit ou meuble bas",
+        "notes": "Ne pas donner trop d'elan avec le pied qui touche le sol. C'est la jambe en appui sur la chaise qui fait la majeure partie de l'effort."
+      },
+      {
+        "id": "F",
+        "name": "Montee de marche unilaterale",
+        "type": "reps",
+        "target_muscles": ["quadriceps", "fessiers"],
+        "description": "Montee sur une chaise ou meuble bas avec une seule jambe.",
+        "execution": "Poser un pied sur la chaise. Monter en poussant avec la jambe sur la chaise. Redescendre en freinant.",
+        "equipment": "Chaise solide, lit ou meuble bas"
+      },
+      {
+        "id": "G",
+        "name": "Elevation jambe arriere (4 pattes)",
+        "type": "reps",
+        "target_muscles": ["fessiers", "ischio-jambiers"],
+        "description": "A quatre pattes, lever une jambe vers l'arriere en contractant le fessier.",
+        "execution": "A quatre pattes, rentrer le ventre pour eviter de cambrer. Lever une jambe vers l'arriere en la gardant legerement pliee. Aller le plus haut possible sans cambrer, en soufflant. Redescendre lentement en amenant le genou vers la poitrine.",
+        "breathing": "Souffler en elevant, inspirer en descendant",
+        "notes": "Lever la jambe tendue (ne pas plier puis tendre). Faire sur bord de lit/canape pour amplitude maximale. Aller lentement. Ne pas prendre d'elan."
+      },
+      {
+        "id": "G1",
+        "name": "Elevation jambe arriere variante",
+        "type": "reps",
+        "target_muscles": ["fessiers", "ischio-jambiers"],
+        "description": "Variante de G avec execution legerement differente.",
+        "execution": "Aller lentement en controlant bien le mouvement. Ne pas prendre d'elan.",
+        "notes": "Apres 2 mois de niveau 3: inverser G et G1 (G1 avant G)."
+      },
+      {
+        "id": "H",
+        "name": "Exercice avance bas du corps",
+        "type": "reps",
+        "target_muscles": ["quadriceps", "fessiers", "ischio-jambiers"],
+        "description": "Exercice avance pour le bas du corps. Penche en avant, bras dans le prolongement du corps. Descente/remontee lente et controlee.",
+        "execution": "Debout, se pencher en avant en gardant le dos droit (ne pas arrondir, mieux vaut cambrer legerement). Bras tendus dans le prolongement du corps. Descendre lentement en gardant le dos droit. Remonter en s'arretant quand le dos est vertical (ne pas cambrer pour se pencher en arriere). Rentrer le ventre pendant l'execution.",
+        "breathing": "Souffler en remontant, inspirer en descendant"
+      }
+    ],
+
+    "taille_ventre": [
+      {
+        "id": "i",
+        "name": "Aspiration abdominale debout",
+        "type": "breathing",
+        "target_muscles": ["transverse"],
+        "description": "Debout, expiration profonde en rentrant le ventre au maximum.",
+        "execution": "Debout, jambes dans le prolongement du corps, mains sur les hanches, dos droit. Flechir legerement les jambes. Souffler lentement en rentrant le ventre au maximum. Pendant l'expiration, s'etirer le dos, allonger le cou vers le haut. Chercher a se grandir.",
+        "breathing": "Viser une expiration de 30 secondes en rentrant le ventre jusque sous les cotes",
+        "target_duration_seconds": 30,
+        "realistic_duration_seconds": 15,
+        "notes": "Faire comme si la partie basse du ventre s'enfoncait jusqu'a la colonne vertebrale. 15 secondes d'expiration est deja tres bien."
+      },
+      {
+        "id": "i1",
+        "name": "Aspiration abdominale couchee",
+        "type": "breathing",
+        "target_muscles": ["transverse"],
+        "description": "Couchee sur le dos, expiration profonde en rentrant le ventre.",
+        "execution": "Couchee sur le dos, reins plaques au sol, jambes pliees, pieds a plat, ecartement des pieds = largeur des hanches. Souffler lentement en rentrant le ventre au maximum. Sortir la tete des epaules (etirer le cou, allonger en abaissant les epaules). Lombaires restent plaquees au sol.",
+        "breathing": "Viser 30 secondes d'expiration",
+        "target_duration_seconds": 30
+      },
+      {
+        "id": "i2",
+        "name": "Aspiration abdominale avec jambe levee",
+        "type": "breathing",
+        "target_muscles": ["transverse"],
+        "description": "Couchee sur le dos, une jambe relevee pliee, main opposee pousse la cuisse (isometrique).",
+        "execution": "Couchee sur le dos, reins plaques au sol, jambes pliees. Relever la jambe droite pliee. Main gauche sur cuisse droite. Souffler en rentrant le ventre au maximum. La main gauche pousse la jambe droite qui reste immobile (contraction isometrique).",
+        "breathing": "Viser 30 secondes d'expiration",
+        "target_duration_seconds": 30,
+        "notes": "Alterner les cotes"
+      },
+      {
+        "id": "i3",
+        "name": "Aspiration abdominale jambes a 90 degres",
+        "type": "breathing",
+        "target_muscles": ["transverse", "abdominaux"],
+        "description": "Couchee sur le dos, jambes serrees relevees a 90 degres.",
+        "execution": "Couchee sur le dos, jambes serrees relevees a 90 degres, reins plaques au sol. Souffler en rentrant le ventre au maximum. Une fois le ventre rentre: ne pas faire d'apnee, inspirer et souffler uniquement par le thorax (le ventre ne bouge pas). Repeter l'operation autant que possible.",
+        "breathing": "Thorax se souleve a l'inspiration, se creuse a l'expiration. Ventre reste rentre au max."
+      },
+      {
+        "id": "i4",
+        "name": "Aspiration abdominale jambes croisees",
+        "type": "breathing",
+        "target_muscles": ["transverse", "abdominaux"],
+        "description": "Meme principe que i3 mais avec les jambes croisees.",
+        "execution": "Couchee sur le dos, reins plaques au sol. Jambes croisees et relevees. Souffler en rentrant le ventre au maximum. Technique de respiration thoracique comme i3.",
+        "breathing": "Meme technique que i3"
+      },
+      {
+        "id": "i5",
+        "name": "Aspiration abdominale couche sur le ventre",
+        "type": "breathing",
+        "target_muscles": ["transverse"],
+        "description": "Couchee sur le ventre, jambes relevees, souffler en rentrant le ventre.",
+        "execution": "Couchee sur le ventre, jambes relevees en arriere. Reins plaques au sol. Souffler lentement en rentrant le ventre au maximum. Une fois vide d'air, technique de respiration thoracique comme i3.",
+        "breathing": "Meme technique que i3"
+      },
+      {
+        "id": "i6",
+        "name": "Releve de buste avec aspiration",
+        "type": "reps",
+        "target_muscles": ["transverse", "grand droit", "abdominaux"],
+        "description": "Crunch combine avec aspiration abdominale.",
+        "execution": "Couchee sur le dos, reins plaques au sol. Souffler en rentrant le ventre au maximum. Garder le ventre rentre autant que possible. Souffler rapidement en montant (releve de buste). Inspirer rapidement en descendant tout en recontractant le ventre au maximum. Rythme rapide."
+      },
+      {
+        "id": "J",
+        "name": "Exercice abdominal J",
+        "type": "reps",
+        "target_muscles": ["abdominaux"],
+        "description": "Exercice abdominal de base pour niveau 1 ventre plat.",
+        "notes": "Fait partie de la rotation programme A du niveau 1"
+      },
+      {
+        "id": "J1",
+        "name": "Exercice abdominal J1",
+        "type": "reps",
+        "target_muscles": ["abdominaux"],
+        "description": "Variante de J pour programme B du niveau 1.",
+        "notes": "Fait partie de la rotation programme B du niveau 1"
+      },
+      {
+        "id": "J2",
+        "name": "Exercice abdominal J2",
+        "type": "reps",
+        "target_muscles": ["abdominaux"],
+        "description": "Variante de J pour programme B du niveau 1.",
+        "notes": "Fait partie de la rotation programme B du niveau 1"
+      },
+      {
+        "id": "K",
+        "name": "Rotation du buste avec baton",
+        "type": "timed",
+        "target_muscles": ["obliques", "transverse"],
+        "description": "Assise sur un support, rotation lente du buste avec un baton derriere les epaules.",
+        "execution": "Assise (ou variante debout) sur un support suffisamment eleve (chaise). Tenir un manche a balai ou baton derriere les epaules. Effectuer lentement une rotation vers la droite puis vers la gauche. Recommencer.",
+        "technique": [
+          "Bloquer le bassin (ne doit pas tourner avec le haut du corps)",
+          "Des qu'une legere resistance est sentie, ne pas aller plus loin",
+          "Aller lentement en rentrant legerement le ventre",
+          "Mouvement regulier sans pauses",
+          "Ne pas creuser les reins",
+          "Se pencher legerement en avant sans plier, garder le dos droit des fesses a la nuque"
+        ],
+        "duration_minutes": [1, 3],
+        "extended_duration_minutes": [5, 30],
+        "notes": "Permet non seulement de perdre la graisse de la taille mais procure aussi une veritable relaxation. Peut etre fait a n'importe quel moment de la journee.",
+        "equipment": "Manche a balai ou baton, chaise"
+      },
+      {
+        "id": "L",
+        "name": "Releve de buste (crunch)",
+        "type": "reps",
+        "target_muscles": ["grand droit", "abdominaux"],
+        "description": "Crunch classique. Partie 2 du programme ventre plat niveau 1.",
+        "notes": "3 series avec 1 min de repos entre chaque"
+      },
+      {
+        "id": "M",
+        "name": "Exercice abdominal M",
+        "type": "reps",
+        "target_muscles": ["obliques", "abdominaux"],
+        "description": "Exercice abdominal supplementaire pour niveau 2.",
+        "notes": "Ajoute au niveau 2 avec L et N"
+      },
+      {
+        "id": "N",
+        "name": "Exercice abdominal N",
+        "type": "reps",
+        "target_muscles": ["obliques", "abdominaux"],
+        "description": "Exercice abdominal supplementaire pour niveau 2.",
+        "notes": "Ajoute au niveau 2 avec M et L"
+      },
+      {
+        "id": "O",
+        "name": "Exercice de finition ventre plat",
+        "type": "reps",
+        "target_muscles": ["transverse", "abdominaux"],
+        "description": "Exercice de finition du programme ventre plat."
+      }
+    ],
+
+    "poitrine": [
+      {
+        "id": "P",
+        "name": "Dips entre deux chaises",
+        "type": "reps",
+        "target_muscles": ["pectoraux", "triceps", "deltoides anterieurs"],
+        "description": "Dips avec les mains en appui sur deux chaises, ecartement de 2 fois la largeur des epaules.",
+        "execution": "Mains ecartees de 2 fois la largeur des epaules, en appui sur deux chaises. Corps tendu et droit (non cambre). Pieds au sol. Descendre le plus bas possible (sans exagerer) en inspirant. Remonter en tendant les bras en soufflant. Garder en permanence le corps droit et tendu, ventre rentre ou plat minimum.",
+        "equipment": "Deux chaises solides",
+        "progressions": {
+          "too_hard": "Commencer mains sur meuble 1m de haut -> 70cm -> 45cm (chaises)",
+          "too_easy": "Pieds sur support plus eleve (70cm+, machine a laver)"
+        }
+      },
+      {
+        "id": "P1",
+        "name": "Dips amplitude reduite (pieds sureleves)",
+        "type": "reps",
+        "target_muscles": ["pectoraux", "triceps", "deltoides anterieurs"],
+        "description": "Mains ecartees de 2 fois la largeur des epaules sur deux chaises. Pieds en appui sur une 3eme chaise. Amplitude reduite.",
+        "execution": "Mains ecartees de 2 fois la largeur des epaules, en appui sur deux chaises. Corps tendu et droit. Pieds en appui sur une troisieme chaise. Descendre le plus bas possible (sans exagerer) en inspirant. Remonter en tendant les bras en soufflant. Corps droit et tendu, ventre rentre.",
+        "equipment": "Trois chaises solides"
+      },
+      {
+        "id": "P2",
+        "name": "Dips amplitude complete (mains rapprochees)",
+        "type": "reps",
+        "target_muscles": ["pectoraux", "triceps"],
+        "description": "Mains distantes de 35cm sur un support de ~45cm de haut (tabouret, canape, 2 chaises cote a cote). Amplitude complete.",
+        "execution": "Mains en appui sur un support, distantes de 35cm. Support haut d'environ 45cm. Descendre en inspirant. Remonter en soufflant. Ne jamais cambrer meme quand l'effort devient difficile, garder les fesses legerement pointees vers l'arriere. Ventre rentre ou plat.",
+        "equipment": "Support de ~45cm (tabouret, canape, 2 chaises cote a cote)"
+      },
+      {
+        "id": "Q",
+        "name": "Pompes serrees",
+        "type": "reps",
+        "target_muscles": ["pectoraux", "triceps"],
+        "description": "Pompes avec mains rapprochees (35cm d'ecart) sur support de ~45cm.",
+        "execution": "Mains distantes de 35cm, en appui sur un support de ~45cm. Descendre en inspirant, remonter en soufflant. Ne pas cambrer. Corps droit et tendu.",
+        "equipment": "Support de ~45cm",
+        "progressions": {
+          "feet_floor": "Niveau 1 - pieds au sol",
+          "feet_elevated": "Niveau 2+ - pieds sur chaise (~45cm)",
+          "hands_closer": "Avance: 35cm -> 25cm -> 15cm d'ecart entre les mains"
+        }
+      },
+      {
+        "id": "R",
+        "name": "Pompes ecartees (dips entre barres paralleles)",
+        "type": "reps",
+        "target_muscles": ["pectoraux", "deltoides"],
+        "description": "En appui sur deux barres paralleles ou deux montants (chaises d'environ 1m de haut, ecart ~60cm). Flexion des bras sans que les pieds touchent le sol.",
+        "execution": "En appui sur deux barres ou montants paralleles. Hauteur ~1m, ecart ~60cm. Plier les jambes si necessaire. Flexion des bras en inspirant (descente), extension en soufflant (montee). Ne pas descendre trop bas. Plier les jambes: genoux vers poitrine ou talons vers fesses.",
+        "equipment": "Barres paralleles ou 2 chaises hautes (~1m, ecart ~60cm)",
+        "safety": "Ne pas descendre trop bas (observer la position basse correcte)",
+        "positions": {
+          "debutante": "Pieds au sol",
+          "confirmee": "Pieds sur chaise (~45cm)",
+          "avancee": "Pieds sur support plus eleve (70cm+)"
+        }
+      },
+      {
+        "id": "S",
+        "name": "Dips sur barres paralleles",
+        "type": "reps",
+        "target_muscles": ["pectoraux", "deltoides", "triceps"],
+        "description": "Dips sur barres paralleles ou chaises hautes (~1m, ecart ~60cm).",
+        "execution": "En appui sur deux barres paralleles ou montants. Hauteur ~1m, ecart ~60cm. Flexion des bras en inspirant. Extension en soufflant. Ne pas descendre trop bas.",
+        "equipment": "Barres paralleles ou 2 chaises hautes (~1m)"
+      },
+      {
+        "id": "T",
+        "name": "Traction dorsale (barre, prise pronation)",
+        "type": "reps",
+        "target_muscles": ["dorsaux", "biceps", "rhomboides"],
+        "description": "Traction a la barre fixe, paumes vers l'avant (pronation), ecart = largeur des epaules.",
+        "execution": "Barre fixee dans l'encadrement d'une porte. Paumes tournees vers l'avant (pas vers soi). Ecart entre les mains = largeur des epaules. Inspirer en pliant les bras pour monter. Gonfler la poitrine. Cambrer le haut du dos en tirant les epaules en arriere. Faire comme si les omoplates devaient se toucher en fin de mouvement. Souffler en redescendant bras tendus.",
+        "equipment": "Barre fixe (encadrement de porte, entre 2 murs ou 2 poteaux)",
+        "positions": {
+          "sportive": "Position de base - paumes vers l'avant, ecart largeur epaules",
+          "athlete": "Position plus difficile - ecart legerement plus grand",
+          "haut_niveau": "Position la plus difficile - ecart maximum"
+        }
+      },
+      {
+        "id": "T1",
+        "name": "Traction dorsale prise large",
+        "type": "reps",
+        "target_muscles": ["dorsaux", "biceps", "rhomboides"],
+        "description": "Meme exercice que T mais avec ecart = 2 fois la largeur des epaules.",
+        "execution": "Meme technique que T. Ecart entre les mains = environ 2 fois la largeur des epaules. Paumes vers l'avant. Inspirer en montant, gonfler la poitrine, cambrer le haut du dos, tirer les epaules en arriere. Souffler en redescendant. Concentration parfaite. Peut aussi se faire avec une table ou un bureau.",
+        "equipment": "Barre fixe ou table/bureau"
+      },
+      {
+        "id": "U",
+        "name": "Pont (bridge)",
+        "type": "reps",
+        "target_muscles": ["dorsaux", "lombaires", "deltoides", "fessiers"],
+        "description": "Exercice de pont dorsal en 3 etapes progressives pour le dos et la souplesse.",
+        "execution": "Execution en 3 etapes: Etape 1 - Pont basique (epaules et pieds au sol, soulever les hanches). Etape 2 - Pont sur les mains (mains et pieds au sol, pousser les hanches vers le haut). Etape 3 - Pont complet (arc complet, bras tendus).",
+        "notes": "Exercice progressif en 3 etapes. Ne pas bruler les etapes."
+      },
+      {
+        "id": "V",
+        "name": "Traction a la barre (prise supination)",
+        "type": "reps",
+        "target_muscles": ["biceps", "avant-bras", "dorsaux"],
+        "description": "Traction a la barre fixe avec paumes tournees vers soi (supination).",
+        "execution": "Barre fixee dans encadrement de porte. Paumes tournees vers le visage. Distance entre les mains = largeur des epaules. Se suspendre bras tendus. Inspirer. En soufflant, monter le menton au-dessus de la barre. Inspirer en descendant, souffler en remontant.",
+        "equipment": "Barre fixe",
+        "amplitude_note": "Commencer en demi-amplitude (ne monter qu'a mi-chemin). Quand 15-20 reps en demi-amplitude: passer en amplitude complete."
+      }
+    ],
+
+    "bras": [
+      {
+        "id": "W",
+        "name": "Pompes murales progressives",
+        "type": "reps",
+        "target_muscles": ["triceps", "pectoraux", "deltoides"],
+        "description": "Pompes contre un mur avec les mains qui descendent progressivement pour augmenter la difficulte.",
+        "execution": "Face a un mur, poser les mains a une hauteur d'environ 1m50. Effectuer une flexion jusqu'a ce que la tete et les avant-bras touchent le mur. Remonter au point de depart en soufflant. Quand 20+ reps: descendre les mains de quelques centimetres lors de la prochaine seance. Et ainsi de suite.",
+        "progression": "Descendre les mains de quelques cm quand 20+ reps atteintes. Quand trop bas pour le mur (mains glissent), passer a un meuble bas (40-50cm) ou une chaise calee contre un mur.",
+        "equipment": "Mur (puis meuble bas ou chaise)",
+        "notes": "Pieds nus sur carrelage pour ne pas glisser. Ne pas donner d'a-coups. Se concentrer."
+      },
+      {
+        "id": "X",
+        "name": "Dips sur chaise (triceps)",
+        "type": "reps",
+        "target_muscles": ["triceps"],
+        "description": "Dips arriere avec les mains en appui sur une chaise derriere soi.",
+        "execution": "Mains en appui sur le bord d'une chaise derriere soi. Jambes tendues devant. Descendre en pliant les coudes vers l'arriere. Remonter en soufflant.",
+        "equipment": "Chaise solide"
+      },
+      {
+        "id": "Y",
+        "name": "Extension sur support",
+        "type": "reps",
+        "target_muscles": ["triceps", "deltoides"],
+        "description": "Extension des bras sur un support.",
+        "execution": "En appui sur un support. Effectuer des extensions des bras en controlant le mouvement.",
+        "positions": {
+          "debutante": "Support haut (~1m)",
+          "intermediaire": "Support moyen (~70cm)",
+          "avancee": "Support bas (~45cm)"
+        }
+      },
+      {
+        "id": "Z",
+        "name": "Traction barre supination (biceps)",
+        "type": "reps",
+        "target_muscles": ["biceps", "avant-bras"],
+        "description": "Traction a la barre fixee a basse hauteur, paumes vers soi, pour cibler les biceps.",
+        "execution": "Barre fixee entre 2 murs ou dans cadre de porte a basse hauteur. Distance barre-sol calculee pour que les epaules ne touchent pas le sol bras tendus (environ 5cm du sol). Paumes vers soi. Tirer pour monter le menton au-dessus de la barre.",
+        "equipment": "Barre fixe a basse hauteur",
+        "positions": {
+          "sportive": "Position de base",
+          "athlete": "Position plus difficile",
+          "haut_niveau": "Position la plus difficile"
+        }
+      }
+    ],
+
+    "souplesse": [
+      {"id": "1", "name": "Etirement bras au-dessus de la tete", "zone": "haut_du_corps", "target_muscles": ["bras", "dos superieur"], "description": "Mains entrecroisees au-dessus de la tete, paumes vers le plafond. Pousser en tendant les bras comme pour toucher le plafond. Sentir l'etirement le long des bras et soulagement entre les omoplates."},
+      {"id": "2", "name": "Etirement bras paumes jointes", "zone": "haut_du_corps", "target_muscles": ["bras", "dos superieur"], "description": "Variante de l'exercice 1. Paumes se touchent au-dessus de la tete. Pousser vers le plafond."},
+      {"id": "3", "name": "Etirement triceps/epaule", "zone": "haut_du_corps", "target_muscles": ["triceps", "epaules"], "description": "Lever le bras gauche a la verticale, descendre l'avant-bras gauche derriere la tete. Monter l'avant-bras droit dans le dos et attraper la main gauche avec la droite. Inverser ensuite."},
+      {"id": "4", "name": "Paumes jointes dans le dos", "zone": "haut_du_corps", "target_muscles": ["epaules", "pectoraux"], "description": "Debout, bras le long du corps. Monter les avant-bras dans le dos et tenter de faire toucher les paumes. A force d'entrainement, reussir a coller les paumes l'une contre l'autre. Pousser en respirant calmement."},
+      {"id": "5", "name": "Suspension a la barre", "zone": "haut_du_corps", "target_muscles": ["dos", "epaules", "colonne vertebrale"], "description": "Se suspendre a une barre fixe. Si barre trop haute: monter sur chaise. Si pas assez haute: plier les jambes (genoux vers poitrine ou talons vers fesses). Alterner les deux positions.", "equipment": "Barre fixe"},
+      {"id": "6", "name": "Etirement epaules barre derriere", "zone": "haut_du_corps", "target_muscles": ["epaules", "pectoraux"], "description": "Debout sous la barre fixe, ecart pieds ~35cm. Monter les bras derriere pour attraper la barre, paumes vers le plafond. Reculer les pieds et plier progressivement les jambes pour sentir l'etirement dans les epaules. Variante: paumes vers le sol (etire aussi le haut de la poitrine).", "equipment": "Barre fixe"},
+      {"id": "7", "name": "Inclinaison laterale debout", "zone": "haut_du_corps", "target_muscles": ["obliques", "cotes", "taille"], "description": "Debout, ecart pieds legerement superieur a la largeur des epaules. Se pencher sur le cote progressivement. Main droite descend le long de la jambe droite vers la cheville. Sentir l'etirement le long des cotes puis jusqu'a la taille. Position avancee: descendre plus bas."},
+      {"id": "8", "name": "Inclinaison laterale assise", "zone": "haut_du_corps", "target_muscles": ["dos superieur", "obliques"], "description": "Variante de l'exercice 7 assise en tailleur ou en lotus. L'etirement est davantage localise a la partie superieure du dos. Plus la respiration est profonde, plus l'exercice est efficace."},
+      {"id": "9", "name": "Etirement allonge bras/jambes", "zone": "haut_du_corps", "target_muscles": ["cotes", "poitrine", "corps entier"], "description": "Allongee au sol, tendre les bras vers l'arriere et les jambes en poussant les orteils le plus loin possible. Imaginer etre ecartelee. Respiration ample pour ressentir l'etirement dans les cotes et la poitrine."},
+      {"id": "10", "name": "Inclinaison laterale de la tete", "zone": "haut_du_corps", "target_muscles": ["cou", "trapeze"], "description": "Assise ou debout, pencher progressivement la tete du cote droit. Se concentrer pour que l'effort se fasse a la base du cou (cote gauche) et non sous l'oreille. Buste droit en permanence. Si difficile: s'asseoir sur une chaise et se tenir aux bords."},
+      {"id": "11", "name": "Etirement nuque allonge", "zone": "haut_du_corps", "target_muscles": ["nuque", "cervicales"], "description": "Allongee au sol, entrecroiser les doigts et saisir la nuque. Ramener progressivement la tete vers l'avant jusqu'a sentir une tension agreable. Sentir l'etirement le long de la nuque, sans forcer excessivement."},
+      {"id": "12", "name": "Penche avant paumes dans le dos", "zone": "haut_du_corps", "target_muscles": ["epaules", "dos", "ischio-jambiers"], "description": "Reprendre la position de l'exercice 4 (paumes jointes dans le dos). Se pencher en avant avec l'intention de poser le front sur les cuisses. Ne pas forcer si impossible."},
+      {"id": "13", "name": "Rotation buste assise", "zone": "milieu_du_corps", "target_muscles": ["obliques", "dos", "hanches"], "description": "Assise au sol, jambe droite tendue, jambe gauche pliee (pied gauche contre genou droit). Coude droit contre genou gauche. En tournant le buste, main gauche posee derriere soi. Respiration profonde. Alterner les cotes."},
+      {"id": "14", "name": "Etirement avant-bras a quatre pattes", "zone": "haut_du_corps", "target_muscles": ["avant-bras", "poignets"], "description": "A quatre pattes, tourner les poignets pour que les doigts pointent vers les genoux. Reculer le bassin en pliant les jambes. Ressentir l'etirement dans les avant-bras."},
+      {"id": "15", "name": "Etirement poignet", "zone": "haut_du_corps", "target_muscles": ["poignets", "avant-bras"], "description": "Coude droit appuye sur la cuisse. Saisir le dessus de la main droite avec la main gauche. Exercer une pression moderee pour plier le poignet davantage. Les doigts se rapprochent progressivement des avant-bras. Exercer ensuite le poignet gauche."},
+      {"id": "16", "name": "Genou vers poitrine allonge", "zone": "bas_du_corps", "target_muscles": ["fessiers", "lombaires", "hanches"], "description": "Allongee au sol, saisir le genou droit a deux mains et le tirer vers la poitrine, tout en gardant la jambe gauche tendue. Faire de meme avec le genou gauche."},
+      {"id": "17", "name": "Flexion avant jambe tendue", "zone": "bas_du_corps", "target_muscles": ["ischio-jambiers", "mollets", "dos"], "description": "Assise, une jambe tendue, se pencher vers l'avant en progressant le long de la jambe avec les mains. Objectif: saisir la plante du pied en posant la poitrine sur la cuisse tendue. Faire les deux cotes."},
+      {"id": "18", "name": "Flexion avant variante hanche", "zone": "bas_du_corps", "target_muscles": ["ischio-jambiers", "hanches"], "description": "Variante de l'exercice 17 avec la jambe pliee positionnee differemment. Permet aussi de sentir un etirement de la hanche (cote jambe pliee). Pour accentuer: pousser la jambe pliee davantage en arriere."},
+      {"id": "19", "name": "Flexion avant debout", "zone": "bas_du_corps", "target_muscles": ["ischio-jambiers", "lombaires", "dos"], "description": "Debout, jambes legerement pliees. Se pencher en avant et toucher le sol avec la pointe des doigts. Si assez souple: poser les paumes a plat. Progression: plier suffisamment les jambes pour poser les paumes, puis tendre les jambes en gardant les paumes au sol."},
+      {"id": "20", "name": "Inclinaison laterale debout (bas du corps)", "zone": "bas_du_corps", "target_muscles": ["adducteurs", "obliques", "ischio-jambiers"], "description": "Variante de l'exercice 19 mais en se penchant sur les cotes (alternativement cote droit et cote gauche)."},
+      {"id": "21", "name": "Penche avant en tailleur", "zone": "milieu_du_corps", "target_muscles": ["hanches", "adducteurs", "dos"], "description": "En tailleur, se pencher vers l'avant. Premier objectif: poser les coudes au sol. Ensuite: poser le front au sol (le front, pas le dessus du crane). Garder les fesses collees au sol. Soutenir le front avec les doigts si trop de tension dans le cou."},
+      {"id": "22", "name": "Fente avant au sol (psoas)", "zone": "milieu_du_corps", "target_muscles": ["psoas", "quadriceps", "aine"], "description": "Genou arriere au sol. Faire glisser le genou arriere le plus loin possible (buste reste droit). Avancer le bassin en pliant la jambe avant. Sentir l'etirement dans l'aine. Le bassin s'avance et s'abaisse simultanement. Utiliser un coussin/serviette sous le genou.", "equipment": "Coussin ou serviette pour le genou"},
+      {"id": "23", "name": "Grand ecart avant progressif", "zone": "milieu_du_corps", "target_muscles": ["psoas", "ischio-jambiers", "quadriceps"], "description": "Reprendre la position de l'exercice 22. Quand le genou est a la verticale du pied, avancer lentement le pied jusqu'a ce que l'etirement devienne legerement douloureux. Faire les deux cotes."},
+      {"id": "24", "name": "Ecart genoux allonge", "zone": "bas_du_corps", "target_muscles": ["adducteurs", "hanches"], "description": "Couchee sur le dos, attraper chaque genou pour aider les jambes a s'ecarter. Le bas du dos doit rester colle au sol: ne pas creuser les reins."},
+      {"id": "25", "name": "Grand ecart facial debout", "zone": "bas_du_corps", "target_muscles": ["adducteurs", "ischio-jambiers"], "description": "Debout, se pencher en avant et poser les paumes a plat sur le sol. Ecarter les jambes jusqu'a ressentir l'etirement a l'interieur des cuisses. Preferable sur sol lisse pour laisser glisser les pieds. Niveaux: debutant a bon niveau."},
+      {"id": "26", "name": "Ecart jambes assise sur chaise", "zone": "bas_du_corps", "target_muscles": ["adducteurs", "hanches"], "description": "Assise sur le bord d'une chaise, ecarter les jambes et les pieds. Croiser les bras et se pencher en avant. Essayer de poser les coudes au sol. Descendre le plus bas possible.", "equipment": "Chaise"},
+      {"id": "27", "name": "Penche avant jambe pliee (coudes au sol)", "zone": "milieu_du_corps", "target_muscles": ["ischio-jambiers", "hanches"], "description": "Reprendre la position de l'exercice 18. Cette fois essayer de poser les coudes au sol. Commencer par poser les mains, puis progressivement amener les avant-bras au sol."},
+      {"id": "28", "name": "Ecart genoux (a genoux)", "zone": "milieu_du_corps", "target_muscles": ["adducteurs", "hanches"], "description": "A genoux sur un sol glissant. Ecarter presque au maximum les cuisses. Poser les coudes au sol et pousser les fesses vers l'arriere comme pour s'asseoir entre les mollets."},
+      {"id": "29", "name": "Rotation hanche allonge", "zone": "bas_du_corps", "target_muscles": ["hanches", "fessiers", "obliques"], "description": "Allongee sur le dos, plier une jambe en gardant l'autre tendue. Essayer de poser le genou au sol (rotation) en gardant les epaules collees au sol. Legere pression de la main possible. Puis deplier la jambe et saisir la pointe du pied."},
+      {"id": "30", "name": "Rotation hanche jambe depliee", "zone": "bas_du_corps", "target_muscles": ["ischio-jambiers", "hanches", "fessiers"], "description": "Suite de l'exercice 29. Une fois le genou au sol, deplier la jambe et chercher a saisir la pointe du pied. Ramener les doigts de pied vers soi."},
+      {"id": "31", "name": "Etirement quadriceps allonge", "zone": "bas_du_corps", "target_muscles": ["quadriceps"], "description": "Une jambe tendue, l'autre pliee (pied dans le prolongement du mollet, doigts de pied vers l'arriere, pas vers le cote). Se pencher progressivement en arriere. Commencer par poser un coude au sol, puis s'allonger completement. Le genou ne doit pas decoller. Exercer les deux cotes."},
+      {"id": "32", "name": "Etirement quadriceps assis entre mollets", "zone": "bas_du_corps", "target_muscles": ["quadriceps"], "description": "A genoux, jambes ecartees pour s'asseoir entre les mollets. Se laisser aller, poser les fesses au sol. Se pencher en arriere progressivement. Etapes: poser les mains loin derriere, poser les coudes, poser les epaules. Ne pas trop creuser les reins. Objectif: se coucher sur le dos puis abaisser les reins au sol."},
+      {"id": "33", "name": "Etirement mollet (fente)", "zone": "bas_du_corps", "target_muscles": ["mollets", "tendon d'Achille"], "description": "Talon legerement decolle. Se pencher en avant en evitant de decoller davantage le talon. Essayer de poser le talon au sol sans revenir en arriere. Sentir l'etirement dans le mollet et le tendon d'Achille. Exercer les deux cotes."},
+      {"id": "34", "name": "Etirement mollet sur cale", "zone": "bas_du_corps", "target_muscles": ["mollets", "tendon d'Achille"], "description": "Installer le premier tiers de la plante du pied sur une cale, une marche ou un barreau d'echelle. Pousser le talon vers le bas comme pour que les orteils viennent toucher le tibia. Sentir l'etirement dans le mollet.", "equipment": "Cale, marche ou barreau d'echelle"},
+      {"id": "35", "name": "Etirement dessus du pied", "zone": "bas_du_corps", "target_muscles": ["dessus du pied", "tibial anterieur"], "description": "Etirer le dessus du pied en pesant dessus, en pliant si necessaire l'autre jambe."}
+    ]
+  },
+
+  "flexibility_program": {
+    "name": "Souplesse",
+    "description": "Programme de souplesse a faire a chaque seance de musculation. La souplesse s'acquiert progressivement. Distinguer la douleur qui aide a progresser de celle qui risque de provoquer des blessures.",
+    "importance": [
+      "Eviter l'usure prematuree des articulations et des vertebres",
+      "Prevenir les hernies discales",
+      "Ameliorer la circulation sanguine dans les muscles",
+      "Favoriser la perte de graisse (meilleurs echanges muscle/graisse)",
+      "Procurer grace et elegance dans la demarche",
+      "Ameliorer les performances sportives",
+      "Reduire le risque de blessures"
+    ],
+    "breathing": "Respiration ample et profonde. L'inspiration doit durer, comme l'expiration. Ne jamais retenir son souffle. Imaginer que l'air emplit la poitrine et le ventre.",
+    "timing": {
+      "pre_workout": {
+        "hold_seconds": [5, 10],
+        "description": "Avant une seance de musculation ou d'endurance, tenir chaque position 5 a 10 secondes (echauffement)"
+      },
+      "post_workout": {
+        "hold_seconds": [20, 60],
+        "description": "Apres l'entrainement, tenir chaque position au moins 20 secondes. Viser 30s a 1min quand l'etirement devient desagreable pour progresser rapidement."
+      },
+      "maintenance": {
+        "hold_seconds": 15,
+        "description": "Quand un exercice devient facile, 15s suffisent si on s'etire au moins 3x/semaine."
+      }
+    },
+    "safety_rules": [
+      "Toujours s'etirer lentement",
+      "Toujours revenir lentement a la position de depart (risque de blessure si relachement brutal)",
+      "Ne pas bruler les etapes",
+      "Lire attentivement les descriptions et etudier les positions avant de commencer"
+    ],
+    "for_lower_back_pain": {
+      "exercises": [7, 12, 16, 17, 18, 19, 20, 21, 22, 23, 26, 29, 30],
+      "prescription": "Faire 2 a 3 fois chacun de ces exercices au lieu d'une seule fois"
+    },
+    "exercise_order": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35],
+    "customization_note": "Apres habitude, on peut bouleverser l'ordre prescrit (ex: tous les exercices au sol puis ceux debout). On peut aussi chercher des variantes dans des livres specialises (stretching, yoga)."
+  },
+
+  "endurance": {
+    "description": "Recommandations pour l'entrainement d'endurance (cardio).",
+    "general_rules": [
+      "Ne JAMAIS faire endurance le meme jour que la musculation (sauf si seances coupees en deux)",
+      "Ne pas depasser 30 minutes pour une activite soutenue sans pauses (jogging)",
+      "Le velo en alternant montees/descentes autorise des sessions plus longues"
+    ],
+    "recommended_activities": ["natation", "jogging", "velo", "corde a sauter", "velo d'appartement", "rollers", "squash"],
+    "by_goal": {
+      "condition_physique": {
+        "sessions_per_week": [1, 2],
+        "description": "1 a 2 seances en plus de la musculation"
+      },
+      "energy_boost": {
+        "sessions_per_week": [2, 3],
+        "description": "2 a 3 seances en plus de la musculation"
+      },
+      "weight_loss": {
+        "sessions_per_week": [2, 3],
+        "duration_minutes_start": 10,
+        "duration_minutes_target": 30,
+        "notes": "10 min au debut si sedentaire avec beaucoup de poids a perdre, augmenter progressivement"
+      },
+      "muscle_gain": {
+        "sessions_per_week": [0, 1],
+        "description": "Maximum 1 seance les 3 premiers mois, augmenter progressivement ensuite"
+      }
+    },
+    "jump_rope": {
+      "description": "Alternative si pas de velo/natation/jogging possible",
+      "method": "Commencer par 30s de saut, 1-2min de repos. Augmenter progressivement. Objectif: 30min avec quelques pauses.",
+      "warning": "Bien etirer mollets et pieds. Si mollets se developpent trop vite, reduire ou supprimer."
+    },
+    "fat_loss_specific": {
+      "description": "Pour perte de graisse acceleree",
+      "frequency": "1 seance par jour (sauf jours de musculation)",
+      "rest_days": "Garder 1 a 2 jours de repos complet par semaine",
+      "bike_method": "30 min sans pause. Commencer resistance au minimum, augmenter progressivement toutes les 5 min. Semaine apres semaine, augmenter un peu plus."
+    },
+    "heart_rate_goals": {
+      "sedentary_average": 70,
+      "good_goal": [60, 65],
+      "excellent_goal": 50,
+      "note": "Pour 50 bpm: 2-3 seances serieuses d'endurance par semaine en plus de la musculation"
+    }
+  },
+
+  "nutrition": {
+    "description": "Conseils nutritionnels generaux (non exhaustifs, resumes du PDF)",
+    "weight_loss": {
+      "principle": "Reprendre le plan alimentaire de base, manger sans se bourrer, arreter avant d'avoir l'estomac plein",
+      "snack": "Entre 16h et 18h: yaourt allege, verre de lait de soja, blanc d'oeuf, tranche de pain azyme, fruit",
+      "if_plateau": "Reduire pates/riz/pain progressivement. Ajouter endurance si besoin.",
+      "supplements": "Comprime vitamines/mineraux chaque matin. Si regime serieux: matin, midi et soir."
+    },
+    "weight_gain": {
+      "principle": "Reprendre le plan alimentaire de base, augmenter riz/pates/pain/feculents a chaque repas. Sortir de table le ventre bien plein.",
+      "snack": "Fromage blanc 0% avec fruit coupe, pain azyme, confiture, 1-2 petits verres de lait de soja",
+      "if_no_gain": "Vous ne mangez pas assez. Une fois l'objectif atteint, supprimer le gouter."
+    }
+  },
+
+  "_ambiguities": [
+    {
+      "id": "AMB_01",
+      "topic": "Exercice A - meme exercice aux niveaux 1 et 3",
+      "description": "L'exercice A (chaise isometrique) est identique aux niveaux 1 et 3. Pas de progression specifique sur cet exercice entre les niveaux, juste le maintien de 3 minutes.",
+      "status": "confirmed"
+    },
+    {
+      "id": "AMB_02",
+      "topic": "Exercice B vs B1 - seuils de reps",
+      "description": "Au niveau 1: commencer par B, passer a B1 quand 25 reps. Passer au niveau 2 quand 30 reps a B1 (1ere serie) et 20 reps a C (1ere serie). Les chiffres sont confirmes par la lecture visuelle et l'OCR.",
+      "status": "confirmed"
+    },
+    {
+      "id": "AMB_03",
+      "topic": "Temps de repos niveau 3 bas du corps",
+      "description": "Les temps de repos entre les exercices unilateraux du niveau 3 (B2, E, F, G, G1) sont indiques comme 'une minute' environ dans l'OCR. A valider: certains passages OCR sont partiellement illisibles ('Ure stra', 'Ur £0'). Utiliser 60 secondes par defaut.",
+      "status": "a_valider"
+    },
+    {
+      "id": "AMB_04",
+      "topic": "Exercices J, J1, J2 - descriptions visuelles",
+      "description": "Les pages de description de J, J1, J2 sont principalement des images/dessins avec peu de texte extractible. Les exercices sont des variantes d'exercices abdominaux. Pour l'app, proposer des descriptions generiques basees sur les images observees: J = exercice abdominal de base, J1 et J2 = variantes.",
+      "status": "partiel"
+    },
+    {
+      "id": "AMB_05",
+      "topic": "Exercice D confirme comme sauts verticaux",
+      "description": "L'exercice D est bien des bondissements (sauts verticaux enchaines). Confirme par la description detaillee: sauter verticalement, atterrir sur le premier tiers des pieds, jambes pliees cuisses paralleles, rebondir immediatement.",
+      "status": "confirmed"
+    },
+    {
+      "id": "AMB_06",
+      "topic": "P, P1, P2 - exercices distincts confirmes",
+      "description": "P = dips entre 2 chaises, mains ecartees 2x largeur epaules, pieds au sol. P1 = meme chose mais pieds sur 3eme chaise, amplitude reduite. P2 = mains distantes de 35cm sur support ~45cm, amplitude complete. Ce sont bien 3 exercices distincts avec des positions differentes.",
+      "status": "confirmed"
+    },
+    {
+      "id": "AMB_07",
+      "topic": "Exercices M, N - descriptions",
+      "description": "M et N sont des exercices abdominaux supplementaires du niveau 2 Taille fine. Leurs pages dans le PDF sont des illustrations avec peu de texte. Pour l'app: M et N sont des exercices de crunch/obliques avances a ajouter au programme de niveau 1.",
+      "status": "partiel"
+    },
+    {
+      "id": "AMB_08",
+      "topic": "Decompte des 80 exercices",
+      "description": "Le titre promet 80 exercices. Decompte: Bas du corps (A,B,B1,B2,C,D,E,F,G,G1,H = 11) + Ventre (i,i1-i6,J,J1,J2,K,L,M,N,O = 15) + Poitrine (P,P1,P2,Q,R,S,T,T1,U,V = 10) + Bras (W,X,Y,Z = 4) + Souplesse (1-35 = 35) + Perinee (2 niveaux = 2) + Diaphragme (1) + Echauffement (~2) = ~80. Le compte est approximativement correct.",
+      "status": "confirmed"
+    }
+  ]
+}

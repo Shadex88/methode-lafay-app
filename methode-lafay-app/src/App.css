@@ -1,0 +1,19 @@
+/* App specific styles - main styles are in index.css with Tailwind */
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Prevent rubber band effect on iOS */
+body {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+main {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
